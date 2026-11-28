@@ -1,0 +1,68 @@
+CASA AMORA
+Buffê fictício de casamento
+
+Direção de arte
+Um jantar íntimo à luz natural. Papelaria rosé, linho, porcelana marfim com bordas onduladas e arranjos de flores de jardim. A pavlova de amora assina a capa e reaparece na seleção de sobremesas.
+
+Identidade
+Monograma entrelaçado CA, com formas chapadas, fruto de amora e folhas de pistache. Original em monograma.png e versão web em dist/assets/monograma.webp.
+Amora #65243F · Rosé #A4536B · Pistache #DCE2BA · Marfim #FFFAF5
+Cormorant Garamond em títulos e itálicos. Work Sans em descrições e controles.
+
+Briefing das imagens geradas com ImageGen
+Capa: fotografia horizontal de mesa posta para casamento, pavlova com amoras, prato marfim de borda ondulada, guardanapo rosé, fita vinho, taças rosadas, rosas, dálias e velas. Luz de janela, clima acolhedor.
+Pratos e extras: para cada assunto abaixo, criar uma fotografia individual em ângulo de 45 graus, com porcelana marfim, luz natural e enquadramento completo. Isolar em fundo transparente. Exportar em WebP.
+
+gougere.webp — Gougère de canastra
+three small golden choux cheese puffs filled with ivory cheese cream and chives
+
+tartalete.webp — Tartalete de figo
+two small flaky tartlets, whipped ricotta, ripe halved figs and honey
+
+blini.webp — Blini de salmão
+three miniature buckwheat blini with folded cured salmon ribbons, sour cream and dill
+
+burrata.webp — Burrata de jardim
+a torn creamy burrata, roasted red cherry tomatoes and basil oil
+
+beterraba.webp — Carpaccio de beterraba
+overlapping thin ruby beetroot slices in concentric rings topped with goat cheese and chopped pistachios
+
+camarao.webp — Camarão cítrico
+three curled pink sautéed jumbo shrimp, avocado puree and tiny dots of citrus vinaigrette
+
+file.webp — Filé ao vinho tinto
+seared beef tenderloin medallion sliced to reveal pink center, glossy red wine jus and fresh thyme
+
+ravioli.webp — Ravióli de abóbora
+five delicate orange pumpkin ravioli finished in browned butter with crisp sage
+
+peixe.webp — Peixe em crosta de ervas
+roasted white fish fillet with fine herb crumb crust and lemon butter sauce
+
+batata.webp — Batata mil-folhas
+two neat rectangular golden millefeuille potato stacks, visible thin layers and rosemary
+
+arroz.webp — Arroz de amêndoas
+fluffy white rice with golden toasted sliced almonds and fresh parsley
+
+legumes.webp — Legumes da horta
+dainty roasted baby carrots, green zucchini and French beans with herb oil
+
+pavlova.webp — Pavlova de amora
+a delicate individual white meringue nest with vanilla whipped cream and glossy fresh blackberries, violet coulis
+
+torta.webp — Torta de chocolate
+one elegant triangular slice of dark chocolate ganache tart with cocoa pastry and flaky sea salt
+
+panna.webp — Panna cotta de baunilha
+silky ivory vanilla panna cotta on plate with yellow passionfruit coulis and seeds
+
+bolo.webp — Bolo dos noivos
+small elegant two-tier ivory wedding cake with blush sugar flowers and a few blackberries
+
+bemcasado.webp — Bem-casados
+two Brazilian bem-casado sponge sandwich cakes with dulce de leche beside one wrapped in blush pink crepe paper with satin ribbon
+
+madrugada.webp — Lanche da madrugada
+two mini brioche sliders filled with shredded beef and caramelized onions, no fries
