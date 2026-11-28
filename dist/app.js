@@ -25,7 +25,7 @@ const photo = (id,alt='',lazy=true) => `<img src="assets/${id}.webp" alt="${alt}
 const go = i => { location.hash = routes[i]; };
 function home() {
   return `<div class="cover wrap"><section class="invitation"><div class="kicker flourish">Gastronomia de casamento</div>
-    <h1 tabindex="-1">Casa <i>Amora</i></h1><p class="signature">O menu do seu grande dia.</p>
+    <h1 tabindex="-1"><img src="assets/casa-amora-horizontal.webp" width="1152" height="256" alt="Casa Amora"></h1><p class="signature">O menu do seu grande dia.</p>
     <p class="lede">Dos primeiros bocados à última sobremesa, escolha o que vai à mesa no seu casamento.</p>
     <button class="primary start" data-go="1">Começar minha seleção</button></section>
     <figure class="portrait"><div class="picture"><img src="assets/mesa.webp" srcset="assets/mesa-660.webp 660w, assets/mesa.webp 1280w" sizes="(max-width:720px) 95vw, 550px" width="1280" height="960" alt="Mesa de casamento com pavlova de amora, flores e taças rosé" fetchpriority="high"></div>
